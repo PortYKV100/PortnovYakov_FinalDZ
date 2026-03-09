@@ -6,9 +6,7 @@
     make install        - установить зависимости
     make run-logs /path/log - анализ Suricata логов (базово используется путь `data/suricata_logs.json`)
     make run-ip IP=x.x.x.x - проверить IP через VirusTotal
-    make format         - форматировать код
     make clean          - удалить временные файлы
-    make generate-logs  - сгенерировать тестовые логи
     ══════════════════════════════════════
 ```
 
